@@ -13,20 +13,33 @@ extension DeviceContext {
     )
 }
 
+/// What is kept per server and key ends in a hash of both (`io.atriya.installId.1a2b…`); the
+/// tests that look at what is kept compare the kinds.
+func withoutNamespace(_ key: String) -> String {
+    let parts = key.split(separator: ".")
+    guard let last = parts.last, last.count == 16, last.allSatisfy(\.isHexDigit) else { return key }
+    return parts.dropLast().joined(separator: ".")
+}
+
 final class MockTransport: EventTransport, @unchecked Sendable {
     private let lock = NSLock()
     private var results: [DeliveryResult]
     private let fallback: DeliveryResult
+    private var identifyResults: [DeliveryResult]
     private var sent: [WireBatch] = []
+    private var identified: [IdentifyPayload] = []
 
-    init(results: [DeliveryResult] = [], fallback: DeliveryResult = .delivered) {
+    init(results: [DeliveryResult] = [], fallback: DeliveryResult = .delivered, identifyResults: [DeliveryResult] = []) {
         self.results = results
         self.fallback = fallback
+        self.identifyResults = identifyResults
     }
 
     var batchSizes: [Int] { lock.withLock { sent.map(\.events.count) } }
 
     var batches: [WireBatch] { lock.withLock { sent } }
+
+    var identifyCalls: [IdentifyPayload] { lock.withLock { identified } }
 
     func send(_ batch: WireBatch) async -> DeliveryResult {
         lock.withLock {
@@ -35,7 +48,22 @@ final class MockTransport: EventTransport, @unchecked Sendable {
         }
     }
 
-    func identify(_ payload: IdentifyPayload) async -> DeliveryResult { .delivered }
+    func identify(_ payload: IdentifyPayload) async -> DeliveryResult {
+        lock.withLock {
+            identified.append(payload)
+            return identifyResults.isEmpty ? .delivered : identifyResults.removeFirst()
+        }
+    }
+}
+
+/// Uptime for the pauses after failed sends, moved forward by hand.
+final class TestClock: @unchecked Sendable {
+    private let lock = NSLock()
+    private var seconds: TimeInterval = 1_000
+
+    func now() -> TimeInterval { lock.withLock { seconds } }
+
+    func advance(_ interval: TimeInterval) { lock.withLock { seconds += interval } }
 }
 
 private func event(_ name: String, at date: Date = Date()) -> QueuedEvent {
@@ -74,6 +102,7 @@ private func event(_ name: String, at date: Date = Date()) -> QueuedEvent {
         #expect(context["os"] as? String == "iOS")
         #expect(context["appVersion"] as? String == "1.4 (12)")
         let sent = try #require((json["events"] as? [[String: Any]])?.first)
+        #expect(sent["id"] as? String == queued.id.uuidString.lowercased())
         #expect(sent["offsetMs"] as? Int == 0)
         #expect(sent["occurredAt"] == nil)
         let properties = try #require(sent["properties"] as? [String: Any])
@@ -110,10 +139,12 @@ private func event(_ name: String, at date: Date = Date()) -> QueuedEvent {
 
     @Test func keepsEventsWhileTheBackendIsUnreachable() async {
         let transport = MockTransport(results: [.retryLater])
-        let queue = EventQueue(apiKey: "k", context: .test, transport: transport, storeURL: nil)
+        let clock = TestClock()
+        let queue = EventQueue(apiKey: "k", context: .test, transport: transport, storeURL: nil, uptime: clock.now)
         for index in 0..<3 { queue.enqueue(event("e\(index)")) }
         await queue.flush()
         #expect(queue.count == 3)
+        clock.advance(EventQueue.firstPause)
         await queue.flush()
         #expect(queue.count == 0)
     }
@@ -261,7 +292,7 @@ private func event(_ name: String, at date: Date = Date()) -> QueuedEvent {
     }
 
     private func storedKeys(_ defaults: UserDefaults) -> [String] {
-        defaults.dictionaryRepresentation().keys.filter { $0.hasPrefix("io.atriya.") }.sorted()
+        Set(defaults.dictionaryRepresentation().keys.filter { $0.hasPrefix("io.atriya.") }.map(withoutNamespace)).sorted()
     }
 
     @MainActor

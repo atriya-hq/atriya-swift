@@ -1,4 +1,4 @@
-#if canImport(MetricKit)
+#if canImport(MetricKit) && !os(tvOS) && !os(watchOS)
 import Foundation
 import MetricKit
 

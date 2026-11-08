@@ -3,7 +3,7 @@ import PackageDescription
 
 let package = Package(
     name: "Atriya",
-    platforms: [.iOS(.v16), .macOS(.v13)],
+    platforms: [.iOS(.v16), .macOS(.v13), .watchOS(.v9), .visionOS(.v1)],
     products: [
         .library(name: "Atriya", targets: ["Atriya"]),
     ],

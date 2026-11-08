@@ -1,7 +1,7 @@
 import Foundation
 import os
 
-/// Atriya Analytics for iOS and macOS apps.
+/// Atriya Analytics for iOS, iPadOS, macOS, watchOS and visionOS apps.
 ///
 /// ```swift
 /// Atriya.start(apiKey: "atr_pk_…", baseURL: URL(string: "https://intern.atriya.io")!)
@@ -16,14 +16,15 @@ import os
 /// permission prompt is needed. With `Options.anonymous` nothing is kept on the
 /// device at all.
 public enum Atriya {
-    public static let sdkVersion = "0.1.4"
+    public static let sdkVersion = "0.1.5"
 
     public struct Options: Sendable {
         /// Records app opens and foreground time (`app_open`, `app_background`).
         public var trackAppLifecycle = true
         /// Reports crashes and hangs collected by MetricKit.
         public var reportCrashes = true
-        /// Seconds between automatic uploads.
+        /// Seconds between automatic uploads (at least one). Apps that keep
+        /// running in the background upload at most once a minute there.
         public var flushInterval: TimeInterval = 15
         /// Uploads immediately once this many events are waiting.
         public var flushAt = 30
@@ -61,7 +62,14 @@ public enum Atriya {
         let context = DeviceContext.current()
         let created = storage.withLock { state -> AtriyaClient? in
             guard state == nil else { return nil }
-            let client = AtriyaClient(apiKey: apiKey, baseURL: baseURL, options: options, context: context)
+            let client = AtriyaClient(
+                apiKey: apiKey,
+                baseURL: baseURL,
+                options: options,
+                context: context,
+                storeURL: AtriyaClient.defaultStoreURL(apiKey: apiKey),
+                legacyStoreURL: AtriyaClient.legacyStoreURL()
+            )
             state = client
             return client
         }
@@ -75,6 +83,9 @@ public enum Atriya {
 
     /// Records a custom event, e.g. `track("timer_started")`.
     ///
+    /// Names are cut to 256 characters, properties to 8 KB of JSON; numbers
+    /// that JSON can't hold (NaN, infinity) are left out.
+    ///
     /// - Parameter value: Optional amount, e.g. a purchase price. Values of
     ///   custom events add up to the revenue figures in the dashboard.
     public static func track(_ name: String, value: Double? = nil, properties: [String: AtriyaValue]? = nil) {
@@ -82,18 +93,32 @@ public enum Atriya {
     }
 
     /// Reports a handled error. It appears in the dashboard's error list,
-    /// next to crashes.
+    /// next to crashes, as its domain and code (`NSURLErrorDomain -1001`),
+    /// with the error's type. Nothing else of the error is sent: its message
+    /// and details often carry file paths with user names, addresses with
+    /// tokens or the values of a Swift enum's cases. Add what helps – and
+    /// is safe to send – as `properties`.
     public static func track(error: any Error, properties: [String: AtriyaValue]? = nil) {
+        let report = errorReport(error, properties: properties)
+        client?.record(type: "error", name: report.name, properties: report.properties)
+    }
+
+    /// Name and properties of a handled error: domain, code and type only.
+    static func errorReport(_ error: any Error, properties: [String: AtriyaValue]?) -> (name: String, properties: [String: AtriyaValue]) {
+        let bridged = error as NSError
         var merged = properties ?? [:]
         merged["kind"] = "error"
         merged["errorType"] = .string(String(reflecting: type(of: error)))
-        let message = String(String(describing: error).prefix(256))
-        client?.record(type: "error", name: message, properties: merged)
+        merged["errorDomain"] = .string(bridged.domain)
+        merged["errorCode"] = .int(bridged.code)
+        return ("\(bridged.domain) \(bridged.code)", merged)
     }
 
     /// Links this install to a user of your app. Later events carry the user
     /// ID, and the user shows up in the dashboard's user list. Ignored in
-    /// anonymous mode.
+    /// anonymous mode. The call is kept and sent again until it arrives,
+    /// also across launches; user IDs are cut to 256 characters, and an
+    /// email address the backend wouldn't accept is left out.
     public static func identify(
         userId: String,
         email: String? = nil,
@@ -111,6 +136,8 @@ public enum Atriya {
 
     /// Stops recording until `optIn()` is called. The choice is remembered
     /// across launches, also when made before `start(apiKey:baseURL:options:)`.
+    /// Drops what is waiting and forgets the install and user ID; after
+    /// `optIn()` the app counts as a new install.
     public static func optOut() {
         setOptedOut(true)
     }
@@ -137,7 +164,20 @@ public enum Atriya {
         }
     }
 
-    /// Sends all waiting events now.
+    /// Deletes everything the SDK keeps on this device – install and user ID,
+    /// the last app version, and events and `identify` calls still waiting
+    /// – e.g. for an app's "Delete All Data". The opt-out stays as it is.
+    /// Without an opt-out, recording goes on as for a new install.
+    public static func deleteLocalData() {
+        if let client {
+            client.deleteLocalData()
+        } else {
+            AtriyaClient.deleteLocalData(in: .standard)
+        }
+    }
+
+    /// Sends all waiting events now – unless the last attempts failed or the
+    /// server asked to wait; then the SDK tries again by itself after a pause.
     public static func flush() async {
         await client?.queue.flush()
     }
