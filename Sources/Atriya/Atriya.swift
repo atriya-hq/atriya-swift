@@ -11,17 +11,20 @@ import os
 ///
 /// Screen views count like pageviews, so sessions, retention, funnels and
 /// goals work for apps the same way as for websites. App opens and time in
-/// the foreground are recorded automatically, crashes and hangs arrive via
-/// MetricKit and show up as errors. No advertising ID is used, so no tracking
+/// the foreground are recorded automatically; crashes, hangs and MetricKit's
+/// other diagnostics show up as errors, and how often the app ended and why as
+/// app exits. No advertising ID is used, so no tracking
 /// permission prompt is needed. With `Options.anonymous` nothing is kept on the
 /// device at all.
 public enum Atriya {
-    public static let sdkVersion = "0.1.5"
+    public static let sdkVersion = "0.2.0"
 
     public struct Options: Sendable {
         /// Records app opens and foreground time (`app_open`, `app_background`).
         public var trackAppLifecycle = true
-        /// Reports crashes and hangs collected by MetricKit.
+        /// Reports what MetricKit collects: crashes, hangs, CPU and disk write
+        /// exceptions and slow launches with their stacks, and the app's exits.
+        /// They stay in memory until sent, never on the device.
         public var reportCrashes = true
         /// Seconds between automatic uploads (at least one). Apps that keep
         /// running in the background upload at most once a minute there.
@@ -78,7 +81,7 @@ public enum Atriya {
 
     /// Records a screen view. Screens appear like pages in the dashboard.
     public static func screen(_ name: String, properties: [String: AtriyaValue]? = nil) {
-        client?.record(type: "pageview", path: screenPath(name), properties: properties)
+        client?.record(type: "pageview", path: screenPath(name), properties: properties?.propertyValues)
     }
 
     /// Records a custom event, e.g. `track("timer_started")`.
@@ -89,7 +92,7 @@ public enum Atriya {
     /// - Parameter value: Optional amount, e.g. a purchase price. Values of
     ///   custom events add up to the revenue figures in the dashboard.
     public static func track(_ name: String, value: Double? = nil, properties: [String: AtriyaValue]? = nil) {
-        client?.record(type: "event", name: name, value: value, properties: properties)
+        client?.record(type: "event", name: name, value: value, properties: properties?.propertyValues)
     }
 
     /// Reports a handled error. It appears in the dashboard's error list,
@@ -100,7 +103,7 @@ public enum Atriya {
     /// is safe to send – as `properties`.
     public static func track(error: any Error, properties: [String: AtriyaValue]? = nil) {
         let report = errorReport(error, properties: properties)
-        client?.record(type: "error", name: report.name, properties: report.properties)
+        client?.record(type: "error", name: report.name, properties: report.properties.propertyValues)
     }
 
     /// Name and properties of a handled error: domain, code and type only.

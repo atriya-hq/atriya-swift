@@ -1,0 +1,412 @@
+{
+  "version" : "1.0.0",
+  "callStackTree" : {
+    "callStackPerThread" : true,
+    "callStacks" : [
+      {
+        "threadAttributed" : true,
+        "callStackRootFrames" : [
+          {"binaryUUID" : "7A1D2E3F-4B5C-3D6E-8F70-81A2B3C4D5E6", "offsetIntoBinaryTextSegment" : 6881542144, "sampleCount" : 1, "binaryName" : "libswiftCore.dylib", "address" : 6881797320, "subFrames" : [
+{"binaryUUID" : "7A1D2E3F-4B5C-3D6E-8F70-81A2B3C4D5E6", "offsetIntoBinaryTextSegment" : 6881542144, "sampleCount" : 1, "binaryName" : "libswiftCore.dylib", "address" : 6884624916, "subFrames" : [
+{"binaryUUID" : "7A1D2E3F-4B5C-3D6E-8F70-81A2B3C4D5E6", "offsetIntoBinaryTextSegment" : 6881542144, "sampleCount" : 1, "binaryName" : "libswiftCore.dylib", "address" : 6884330288, "subFrames" : [
+{"binaryUUID" : "7A1D2E3F-4B5C-3D6E-8F70-81A2B3C4D5E6", "offsetIntoBinaryTextSegment" : 6881542144, "sampleCount" : 1, "binaryName" : "libswiftCore.dylib", "address" : 6883474508, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7567325712, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7567318920, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615603396, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615601056, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "9E8D8DE8-794B-3F11-9C1C-4D3C1B2F8E10", "offsetIntoBinaryTextSegment" : 4340137984, "sampleCount" : 1, "binaryName" : "SimpleTime", "address" : 4340331720, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615455664, "subFrames" : [
+{"binaryUUID" : "9E8D8DE8-794B-3F11-9C1C-4D3C1B2F8E10", "offsetIntoBinaryTextSegment" : 4340137984, "sampleCount" : 1, "binaryName" : "SimpleTime", "address" : 4340328720, "subFrames" : [
+{"binaryUUID" : "4C2B9A71-0D3E-3B5F-8A6C-1E9F7D2B4A60", "offsetIntoBinaryTextSegment" : 4351361024, "sampleCount" : 1, "binaryName" : "SimpleTimeKit", "address" : 4351446076, "subFrames" : [
+{"binaryUUID" : "9E8D8DE8-794B-3F11-9C1C-4D3C1B2F8E10", "offsetIntoBinaryTextSegment" : 4340137984, "sampleCount" : 1, "binaryName" : "SimpleTime", "address" : 4340375780, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560753864, "subFrames" : [
+{"binaryUUID" : "9E8D8DE8-794B-3F11-9C1C-4D3C1B2F8E10", "offsetIntoBinaryTextSegment" : 4340137984, "sampleCount" : 1, "binaryName" : "SimpleTime", "address" : 4340250576, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7615618104, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487680, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813487224, "subFrames" : [
+{"binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4", "offsetIntoBinaryTextSegment" : 7813464064, "sampleCount" : 1, "binaryName" : "AttributeGraph", "address" : 7813492244, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618915724, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618912032, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560811764, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618918928, "subFrames" : [
+{"binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C", "offsetIntoBinaryTextSegment" : 7615021056, "sampleCount" : 1, "binaryName" : "SwiftUICore", "address" : 7618899524, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7560881856, "subFrames" : [
+{"binaryUUID" : "0C7A1E55-4B8F-3E62-A9D1-7F3B2C4E6A18", "offsetIntoBinaryTextSegment" : 6687555584, "sampleCount" : 1, "binaryName" : "UIKitCore", "address" : 6689340556, "subFrames" : [
+{"binaryUUID" : "0C7A1E55-4B8F-3E62-A9D1-7F3B2C4E6A18", "offsetIntoBinaryTextSegment" : 6687555584, "sampleCount" : 1, "binaryName" : "UIKitCore", "address" : 6689339808, "subFrames" : [
+{"binaryUUID" : "2D3E4F50-6172-3839-9AAB-BCCDDEEFF001", "offsetIntoBinaryTextSegment" : 6708920320, "sampleCount" : 1, "binaryName" : "QuartzCore", "address" : 6708959772, "subFrames" : [
+{"binaryUUID" : "2D3E4F50-6172-3839-9AAB-BCCDDEEFF001", "offsetIntoBinaryTextSegment" : 6708920320, "sampleCount" : 1, "binaryName" : "QuartzCore", "address" : 6709111896, "subFrames" : [
+{"binaryUUID" : "2D3E4F50-6172-3839-9AAB-BCCDDEEFF001", "offsetIntoBinaryTextSegment" : 6708920320, "sampleCount" : 1, "binaryName" : "QuartzCore", "address" : 6709110080, "subFrames" : [
+{"binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D", "offsetIntoBinaryTextSegment" : 6648233984, "sampleCount" : 1, "binaryName" : "CoreFoundation", "address" : 6648867008, "subFrames" : [
+{"binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D", "offsetIntoBinaryTextSegment" : 6648233984, "sampleCount" : 1, "binaryName" : "CoreFoundation", "address" : 6648864076, "subFrames" : [
+{"binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D", "offsetIntoBinaryTextSegment" : 6648233984, "sampleCount" : 1, "binaryName" : "CoreFoundation", "address" : 6648470472, "subFrames" : [
+{"binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D", "offsetIntoBinaryTextSegment" : 6648233984, "sampleCount" : 1, "binaryName" : "CoreFoundation", "address" : 6648467268, "subFrames" : [
+{"binaryUUID" : "1B2C3D4E-5F60-3718-89AB-CDEF01234567", "offsetIntoBinaryTextSegment" : 7972978688, "sampleCount" : 1, "binaryName" : "GraphicsServices", "address" : 7972983892, "subFrames" : [
+{"binaryUUID" : "0C7A1E55-4B8F-3E62-A9D1-7F3B2C4E6A18", "offsetIntoBinaryTextSegment" : 6687555584, "sampleCount" : 1, "binaryName" : "UIKitCore", "address" : 6691639924, "subFrames" : [
+{"binaryUUID" : "0C7A1E55-4B8F-3E62-A9D1-7F3B2C4E6A18", "offsetIntoBinaryTextSegment" : 6687555584, "sampleCount" : 1, "binaryName" : "UIKitCore", "address" : 6691638940, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7577256132, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7577255704, "subFrames" : [
+{"binaryUUID" : "9E8D8DE8-794B-3F11-9C1C-4D3C1B2F8E10", "offsetIntoBinaryTextSegment" : 4340137984, "sampleCount" : 1, "binaryName" : "SimpleTime", "address" : 4340161324, "subFrames" : [
+{"binaryUUID" : "8F9E0D1C-2B3A-3948-8576-6574839201AB", "offsetIntoBinaryTextSegment" : 7331119104, "sampleCount" : 1, "binaryName" : "dyld", "address" : 7331204020}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}
+        ]
+      },
+      {
+        "threadAttributed" : false,
+        "callStackRootFrames" : [
+          {"binaryUUID" : "70B89F27-1634-3580-A695-57CDB41D7743", "offsetIntoBinaryTextSegment" : 8049393664, "sampleCount" : 1, "binaryName" : "libsystem_kernel.dylib", "address" : 8049396964, "subFrames" : [
+{"binaryUUID" : "70B89F27-1634-3580-A695-57CDB41D7743", "offsetIntoBinaryTextSegment" : 8049393664, "sampleCount" : 1, "binaryName" : "libsystem_kernel.dylib", "address" : 8049410680, "subFrames" : [
+{"binaryUUID" : "70B89F27-1634-3580-A695-57CDB41D7743", "offsetIntoBinaryTextSegment" : 8049393664, "sampleCount" : 1, "binaryName" : "libsystem_kernel.dylib", "address" : 8049410352, "subFrames" : [
+{"binaryUUID" : "70B89F27-1634-3580-A695-57CDB41D7743", "offsetIntoBinaryTextSegment" : 8049393664, "sampleCount" : 1, "binaryName" : "libsystem_kernel.dylib", "address" : 8049409912, "subFrames" : [
+{"binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D", "offsetIntoBinaryTextSegment" : 6648233984, "sampleCount" : 1, "binaryName" : "CoreFoundation", "address" : 6648472652, "subFrames" : [
+{"binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D", "offsetIntoBinaryTextSegment" : 6648233984, "sampleCount" : 1, "binaryName" : "CoreFoundation", "address" : 6648470472, "subFrames" : [
+{"binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D", "offsetIntoBinaryTextSegment" : 6648233984, "sampleCount" : 1, "binaryName" : "CoreFoundation", "address" : 6648467268, "subFrames" : [
+{"binaryUUID" : "4D5E6F70-8192-3A3B-8C4D-5E6F70819203", "offsetIntoBinaryTextSegment" : 6663307264, "sampleCount" : 1, "binaryName" : "Foundation", "address" : 6663654428, "subFrames" : [
+{"binaryUUID" : "4D5E6F70-8192-3A3B-8C4D-5E6F70819203", "offsetIntoBinaryTextSegment" : 6663307264, "sampleCount" : 1, "binaryName" : "Foundation", "address" : 6663653944, "subFrames" : [
+{"binaryUUID" : "0C7A1E55-4B8F-3E62-A9D1-7F3B2C4E6A18", "offsetIntoBinaryTextSegment" : 6687555584, "sampleCount" : 1, "binaryName" : "UIKitCore", "address" : 6696872980, "subFrames" : [
+{"binaryUUID" : "4D5E6F70-8192-3A3B-8C4D-5E6F70819203", "offsetIntoBinaryTextSegment" : 6663307264, "sampleCount" : 1, "binaryName" : "Foundation", "address" : 6663741944, "subFrames" : [
+{"binaryUUID" : "0A1B2C3D-4E5F-3061-8273-8495A6B7C8D9", "offsetIntoBinaryTextSegment" : 9034399744, "sampleCount" : 1, "binaryName" : "libsystem_pthread.dylib", "address" : 9034414536, "subFrames" : [
+{"binaryUUID" : "0A1B2C3D-4E5F-3061-8273-8495A6B7C8D9", "offsetIntoBinaryTextSegment" : 9034399744, "sampleCount" : 1, "binaryName" : "libsystem_pthread.dylib", "address" : 9034406440}]}]}]}]}]}]}]}]}]}]}]}]}
+        ]
+      },
+      {
+        "threadAttributed" : false,
+        "callStackRootFrames" : [
+          {"binaryUUID" : "70B89F27-1634-3580-A695-57CDB41D7743", "offsetIntoBinaryTextSegment" : 8049393664, "sampleCount" : 1, "binaryName" : "libsystem_kernel.dylib", "address" : 8049399224, "subFrames" : [
+{"binaryUUID" : "0A1B2C3D-4E5F-3061-8273-8495A6B7C8D9", "offsetIntoBinaryTextSegment" : 9034399744, "sampleCount" : 1, "binaryName" : "libsystem_pthread.dylib", "address" : 9034406196, "subFrames" : [
+{"binaryUUID" : "0A1B2C3D-4E5F-3061-8273-8495A6B7C8D9", "offsetIntoBinaryTextSegment" : 9034399744, "sampleCount" : 1, "binaryName" : "libsystem_pthread.dylib", "address" : 9034406428}]}]}
+        ]
+      },
+      {
+        "threadAttributed" : false,
+        "callStackRootFrames" : [
+          {"binaryUUID" : "70B89F27-1634-3580-A695-57CDB41D7743", "offsetIntoBinaryTextSegment" : 8049393664, "sampleCount" : 1, "binaryName" : "libsystem_kernel.dylib", "address" : 8049405744, "subFrames" : [
+{"binaryUUID" : "0A1B2C3D-4E5F-3061-8273-8495A6B7C8D9", "offsetIntoBinaryTextSegment" : 9034399744, "sampleCount" : 1, "binaryName" : "libsystem_pthread.dylib", "address" : 9034422828, "subFrames" : [
+{"binaryUUID" : "4D5E6F70-8192-3A3B-8C4D-5E6F70819203", "offsetIntoBinaryTextSegment" : 6663307264, "sampleCount" : 1, "binaryName" : "Foundation", "address" : 6663839052, "subFrames" : [
+{"binaryUUID" : "4C2B9A71-0D3E-3B5F-8A6C-1E9F7D2B4A60", "offsetIntoBinaryTextSegment" : 4351361024, "sampleCount" : 1, "binaryName" : "SimpleTimeKit", "address" : 4351535044, "subFrames" : [
+{"binaryUUID" : "4C2B9A71-0D3E-3B5F-8A6C-1E9F7D2B4A60", "offsetIntoBinaryTextSegment" : 4351361024, "sampleCount" : 1, "binaryName" : "SimpleTimeKit", "address" : 4351532816, "subFrames" : [
+{"binaryUUID" : "9E8D8DE8-794B-3F11-9C1C-4D3C1B2F8E10", "offsetIntoBinaryTextSegment" : 4340137984, "sampleCount" : 1, "binaryName" : "SimpleTime", "address" : 4340711888, "subFrames" : [
+{"binaryUUID" : "9C8B7A6F-5E4D-3C2B-8A19-08F7E6D5C4B3", "offsetIntoBinaryTextSegment" : 6875774976, "sampleCount" : 1, "binaryName" : "libdispatch.dylib", "address" : 6875781964, "subFrames" : [
+{"binaryUUID" : "9C8B7A6F-5E4D-3C2B-8A19-08F7E6D5C4B3", "offsetIntoBinaryTextSegment" : 6875774976, "sampleCount" : 1, "binaryName" : "libdispatch.dylib", "address" : 6875790996, "subFrames" : [
+{"binaryUUID" : "9C8B7A6F-5E4D-3C2B-8A19-08F7E6D5C4B3", "offsetIntoBinaryTextSegment" : 6875774976, "sampleCount" : 1, "binaryName" : "libdispatch.dylib", "address" : 6875821740, "subFrames" : [
+{"binaryUUID" : "9C8B7A6F-5E4D-3C2B-8A19-08F7E6D5C4B3", "offsetIntoBinaryTextSegment" : 6875774976, "sampleCount" : 1, "binaryName" : "libdispatch.dylib", "address" : 6875824668, "subFrames" : [
+{"binaryUUID" : "9C8B7A6F-5E4D-3C2B-8A19-08F7E6D5C4B3", "offsetIntoBinaryTextSegment" : 6875774976, "sampleCount" : 1, "binaryName" : "libdispatch.dylib", "address" : 6875864372, "subFrames" : [
+{"binaryUUID" : "9C8B7A6F-5E4D-3C2B-8A19-08F7E6D5C4B3", "offsetIntoBinaryTextSegment" : 6875774976, "sampleCount" : 1, "binaryName" : "libdispatch.dylib", "address" : 6875866644, "subFrames" : [
+{"binaryUUID" : "0A1B2C3D-4E5F-3061-8273-8495A6B7C8D9", "offsetIntoBinaryTextSegment" : 9034399744, "sampleCount" : 1, "binaryName" : "libsystem_pthread.dylib", "address" : 9034406200, "subFrames" : [
+{"binaryUUID" : "0A1B2C3D-4E5F-3061-8273-8495A6B7C8D9", "offsetIntoBinaryTextSegment" : 9034399744, "sampleCount" : 1, "binaryName" : "libsystem_pthread.dylib", "address" : 9034406428}]}]}]}]}]}]}]}]}]}]}]}]}]}
+        ]
+      },
+      {
+        "threadAttributed" : false,
+        "callStackRootFrames" : [
+          {"binaryUUID" : "70B89F27-1634-3580-A695-57CDB41D7743", "offsetIntoBinaryTextSegment" : 8049393664, "sampleCount" : 1, "binaryName" : "libsystem_kernel.dylib", "address" : 8049396964, "subFrames" : [
+{"binaryUUID" : "70B89F27-1634-3580-A695-57CDB41D7743", "offsetIntoBinaryTextSegment" : 8049393664, "sampleCount" : 1, "binaryName" : "libsystem_kernel.dylib", "address" : 8049410680, "subFrames" : [
+{"binaryUUID" : "70B89F27-1634-3580-A695-57CDB41D7743", "offsetIntoBinaryTextSegment" : 8049393664, "sampleCount" : 1, "binaryName" : "libsystem_kernel.dylib", "address" : 8049410352, "subFrames" : [
+{"binaryUUID" : "70B89F27-1634-3580-A695-57CDB41D7743", "offsetIntoBinaryTextSegment" : 8049393664, "sampleCount" : 1, "binaryName" : "libsystem_kernel.dylib", "address" : 8049409912, "subFrames" : [
+{"binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D", "offsetIntoBinaryTextSegment" : 6648233984, "sampleCount" : 1, "binaryName" : "CoreFoundation", "address" : 6648472652, "subFrames" : [
+{"binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D", "offsetIntoBinaryTextSegment" : 6648233984, "sampleCount" : 1, "binaryName" : "CoreFoundation", "address" : 6648470472, "subFrames" : [
+{"binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D", "offsetIntoBinaryTextSegment" : 6648233984, "sampleCount" : 1, "binaryName" : "CoreFoundation", "address" : 6648467268, "subFrames" : [
+{"binaryUUID" : "3C4D5E6F-7081-3923-8A4B-5C6D7E8F9012", "offsetIntoBinaryTextSegment" : 6700400640, "sampleCount" : 1, "binaryName" : "CFNetwork", "address" : 6700577992, "subFrames" : [
+{"binaryUUID" : "4D5E6F70-8192-3A3B-8C4D-5E6F70819203", "offsetIntoBinaryTextSegment" : 6663307264, "sampleCount" : 1, "binaryName" : "Foundation", "address" : 6663741944, "subFrames" : [
+{"binaryUUID" : "0A1B2C3D-4E5F-3061-8273-8495A6B7C8D9", "offsetIntoBinaryTextSegment" : 9034399744, "sampleCount" : 1, "binaryName" : "libsystem_pthread.dylib", "address" : 9034414536, "subFrames" : [
+{"binaryUUID" : "0A1B2C3D-4E5F-3061-8273-8495A6B7C8D9", "offsetIntoBinaryTextSegment" : 9034399744, "sampleCount" : 1, "binaryName" : "libsystem_pthread.dylib", "address" : 9034406440, "subFrames" : [
+{"binaryUUID" : "0A1B2C3D-4E5F-3061-8273-8495A6B7C8D9", "offsetIntoBinaryTextSegment" : 9034399744, "sampleCount" : 1, "binaryName" : "libsystem_pthread.dylib", "address" : 9034406428}]}]}]}]}]}]}]}]}]}]}]}
+        ]
+      },
+      {
+        "threadAttributed" : false,
+        "callStackRootFrames" : [
+          {"binaryUUID" : "70B89F27-1634-3580-A695-57CDB41D7743", "offsetIntoBinaryTextSegment" : 8049393664, "sampleCount" : 1, "binaryName" : "libsystem_kernel.dylib", "address" : 8049399224, "subFrames" : [
+{"binaryUUID" : "0A1B2C3D-4E5F-3061-8273-8495A6B7C8D9", "offsetIntoBinaryTextSegment" : 9034399744, "sampleCount" : 1, "binaryName" : "libsystem_pthread.dylib", "address" : 9034406196, "subFrames" : [
+{"binaryUUID" : "0A1B2C3D-4E5F-3061-8273-8495A6B7C8D9", "offsetIntoBinaryTextSegment" : 9034399744, "sampleCount" : 1, "binaryName" : "libsystem_pthread.dylib", "address" : 9034406428}]}]}
+        ]
+      },
+      {
+        "threadAttributed" : false,
+        "callStackRootFrames" : [
+          {"binaryUUID" : "70B89F27-1634-3580-A695-57CDB41D7743", "offsetIntoBinaryTextSegment" : 8049393664, "sampleCount" : 1, "binaryName" : "libsystem_kernel.dylib", "address" : 8049405744, "subFrames" : [
+{"binaryUUID" : "2B3C4D5E-6F70-3819-8A2B-3C4D5E6F7081", "offsetIntoBinaryTextSegment" : 7058358272, "sampleCount" : 1, "binaryName" : "libswift_Concurrency.dylib", "address" : 7058671840, "subFrames" : [
+{"binaryUUID" : "9E8D8DE8-794B-3F11-9C1C-4D3C1B2F8E10", "offsetIntoBinaryTextSegment" : 4340137984, "sampleCount" : 1, "binaryName" : "SimpleTime", "address" : 4340734540, "subFrames" : [
+{"binaryUUID" : "9E8D8DE8-794B-3F11-9C1C-4D3C1B2F8E10", "offsetIntoBinaryTextSegment" : 4340137984, "sampleCount" : 1, "binaryName" : "SimpleTime", "address" : 4340731672, "subFrames" : [
+{"binaryUUID" : "2B3C4D5E-6F70-3819-8A2B-3C4D5E6F7081", "offsetIntoBinaryTextSegment" : 7058358272, "sampleCount" : 1, "binaryName" : "libswift_Concurrency.dylib", "address" : 7058676548, "subFrames" : [
+{"binaryUUID" : "2B3C4D5E-6F70-3819-8A2B-3C4D5E6F7081", "offsetIntoBinaryTextSegment" : 7058358272, "sampleCount" : 1, "binaryName" : "libswift_Concurrency.dylib", "address" : 7058679768, "subFrames" : [
+{"binaryUUID" : "0A1B2C3D-4E5F-3061-8273-8495A6B7C8D9", "offsetIntoBinaryTextSegment" : 9034399744, "sampleCount" : 1, "binaryName" : "libsystem_pthread.dylib", "address" : 9034406200, "subFrames" : [
+{"binaryUUID" : "0A1B2C3D-4E5F-3061-8273-8495A6B7C8D9", "offsetIntoBinaryTextSegment" : 9034399744, "sampleCount" : 1, "binaryName" : "libsystem_pthread.dylib", "address" : 9034406428}]}]}]}]}]}]}]}
+        ]
+      }
+    ]
+  },
+  "diagnosticMetaData" : {
+    "appBuildVersion" : "12",
+    "appVersion" : "1.4",
+    "regionFormat" : "DE",
+    "osVersion" : "iPhone OS 27.1 (24B83)",
+    "deviceType" : "iPhone18,2",
+    "platformArchitecture" : "arm64e",
+    "isTestFlightApp" : false,
+    "lowPowerModeEnabled" : false,
+    "pid" : 2214,
+    "bundleIdentifier" : "com.lacodea.simpletime",
+    "exceptionType" : 6,
+    "signal" : 5,
+    "exceptionCode" : 1,
+    "terminationReason" : "Namespace SIGNAL, Code 5 Trace/BPT trap: 5"
+  }
+}

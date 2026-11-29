@@ -1,7 +1,8 @@
 import Foundation
 
 /// An event waiting to be sent. Persisted as-is when the app goes to the
-/// background, so it survives termination and is sent on the next launch.
+/// background, so it survives termination and is sent on the next launch –
+/// except MetricKit's reports (`isDiagnostic`).
 struct QueuedEvent: Codable, Sendable, Equatable {
     /// Goes out with the event, so the backend can tell an event that
     /// arrives twice – e.g. sent once more after the app was stopped before
@@ -11,27 +12,34 @@ struct QueuedEvent: Codable, Sendable, Equatable {
     var name: String?
     var value: Double?
     var path: String?
-    var properties: [String: AtriyaValue]?
+    var properties: [String: PropertyValue]?
     var userId: String?
     /// The install ID; none in anonymous mode.
     var visitorId: String?
     /// When the event happened on this device. Never sent directly: the batch
     /// carries `offsetMs` instead, so a wrong device clock doesn't matter.
     var occurredAt: Date
+    /// A report from MetricKit: a crash, hang or other diagnostic, or the app
+    /// exits of a day. Its properties may take `Limits.diagnosticJSON`, and it
+    /// waits in memory only – never written to the device, in any mode.
+    var isDiagnostic = false
 
     private enum CodingKeys: String, CodingKey {
         case id, type, name, value, path, properties, userId, visitorId, occurredAt
     }
 
     /// The event as the backend accepts it: strings cut to its limits, no
-    /// numbers JSON can't hold (NaN, infinity), properties within 8 KB.
+    /// numbers JSON can't hold (NaN, infinity), properties within 8 KB
+    /// (32 KB for MetricKit's reports).
     func limited() -> QueuedEvent {
         var event = self
         event.type = type.truncated(toUTF16: Limits.type)
         event.name = name?.truncated(toUTF16: Limits.name)
         event.value = value.flatMap { $0.isFinite ? $0 : nil }
         event.path = path?.truncated(toUTF16: Limits.path)
-        event.properties = Limits.properties(properties)
+        event.properties = Limits.properties(
+            properties, limit: isDiagnostic ? Limits.diagnosticJSON : Limits.propertiesJSON
+        )
         event.userId = userId?.truncated(toUTF16: Limits.userId)
         event.visitorId = visitorId?.truncated(toUTF16: Limits.visitorId)
         return event
@@ -48,7 +56,7 @@ extension QueuedEvent {
         name = try container.decodeIfPresent(String.self, forKey: .name)
         value = try container.decodeIfPresent(Double.self, forKey: .value)
         path = try container.decodeIfPresent(String.self, forKey: .path)
-        properties = try container.decodeIfPresent([String: AtriyaValue].self, forKey: .properties)
+        properties = try container.decodeIfPresent([String: PropertyValue].self, forKey: .properties)
         userId = try container.decodeIfPresent(String.self, forKey: .userId)
         visitorId = try container.decodeIfPresent(String.self, forKey: .visitorId)
         occurredAt = try container.decode(Date.self, forKey: .occurredAt)
@@ -61,7 +69,7 @@ struct PendingIdentify: Codable, Sendable, Equatable {
     var userId: String
     var email: String?
     var name: String?
-    var properties: [String: AtriyaValue]?
+    var properties: [String: PropertyValue]?
 
     /// Within the backend's limits: user ID and name cut, an email address
     /// it would refuse left out (the call goes out without it).
@@ -87,7 +95,7 @@ struct WireEvent: Encodable, Equatable, Sendable {
     var name: String?
     var value: Double?
     var path: String?
-    var properties: [String: AtriyaValue]?
+    var properties: [String: PropertyValue]?
     var userId: String?
     var visitorId: String?
     var offsetMs: Int
@@ -151,13 +159,17 @@ enum Limits {
     /// The backend takes up to 8 KB of JSON per event's properties; a little
     /// is kept free because Swift and JavaScript write numbers differently.
     static let propertiesJSON = 8 * 1024 - 256
+    /// MetricKit's reports may take up to 32 KB, less the same margin: the
+    /// stacks of all threads of a crash (servers from the release that goes
+    /// with SDK 0.2.0).
+    static let diagnosticJSON = 32 * 1024 - 256
 
     /// Shortest a long text is cut to before the property is left out.
     private static let shortestCut = 64
 
     /// Properties that fit: numbers JSON can't hold are left out, then the
     /// largest values are shortened (texts) or left out until the rest fits.
-    static func properties(_ properties: [String: AtriyaValue]?, limit: Int = propertiesJSON) -> [String: AtriyaValue]? {
+    static func properties(_ properties: [String: PropertyValue]?, limit: Int = propertiesJSON) -> [String: PropertyValue]? {
         guard var kept = properties?.filter({ $0.value.isJSONNumberSafe }), !kept.isEmpty else { return nil }
         guard jsonLength(kept) > limit else { return kept }
         // `{"a":1,"b":2}`: each entry on its own, plus braces and commas – so
@@ -169,7 +181,7 @@ enum Limits {
         for entry in entries where total > limit {
             let excess = total - limit
             if case .string(let text) = kept[entry.key], text.utf16.count - excess >= shortestCut {
-                let shortened = AtriyaValue.string(text.truncated(toUTF16: text.utf16.count - excess))
+                let shortened = PropertyValue.string(text.truncated(toUTF16: text.utf16.count - excess))
                 kept[entry.key] = shortened
                 total -= entry.length - (jsonLength([entry.key: shortened]) - 2)
             } else {
@@ -189,13 +201,13 @@ enum Limits {
         return address
     }
 
-    private static func jsonLength(_ properties: [String: AtriyaValue]) -> Int {
+    /// The length the backend measures: `JSON.stringify(properties).length`.
+    static func jsonLength(_ properties: [String: PropertyValue]) -> Int {
         let encoder = JSONEncoder()
         encoder.outputFormatting = [.withoutEscapingSlashes]
         guard let data = try? encoder.encode(properties) else { return Int.max }
         return String(decoding: data, as: UTF8.self).utf16.count
     }
-
 }
 
 extension String {

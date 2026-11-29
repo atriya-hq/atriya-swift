@@ -17,7 +17,7 @@ struct IdentifyPayload: Encodable, Sendable {
     var userId: String
     var email: String?
     var name: String?
-    var properties: [String: AtriyaValue]?
+    var properties: [String: PropertyValue]?
 }
 
 protocol EventTransport: Sendable {

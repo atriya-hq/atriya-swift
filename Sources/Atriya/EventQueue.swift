@@ -9,6 +9,11 @@ private let log = Logger(subsystem: "io.atriya.sdk", category: "queue")
 final class EventQueue: @unchecked Sendable {
     /// The backend accepts at most 100 events per request.
     static let batchLimit = 100
+    /// And requests of up to 512 KB (1 MB from the release that goes with SDK
+    /// 0.2.0); a larger one would be refused, and every event in it dropped. A
+    /// batch stays below 400 KB of events, which one event never comes near:
+    /// a crash report takes about 32 KB.
+    static let batchBytes = 400 * 1024
     /// Upper bound while the backend is unreachable; the oldest events go first.
     static let maxStored = 1000
     /// `identify` calls waiting – the latest per user.
@@ -148,7 +153,7 @@ final class EventQueue: @unchecked Sendable {
                 delivered = true
                 continue
             }
-            let batch = lock.withLock { Array(events.prefix(Self.batchLimit)) }
+            let batch = Self.batch(from: lock.withLock { Array(events.prefix(Self.batchLimit)) })
             guard !batch.isEmpty else { return }
             let body = WireBatch(
                 apiKey: apiKey, context: context, events: batch, sentAt: now(), anonymous: anonymous
@@ -162,6 +167,20 @@ final class EventQueue: @unchecked Sendable {
             lock.withLock { events.removeAll { sent.contains($0.id) } }
             delivered = true
         }
+    }
+
+    /// The oldest of `events` that fit into `batchBytes` of JSON, measured as
+    /// the event is kept – about what it takes in the request. At least one.
+    static func batch(from events: [QueuedEvent]) -> [QueuedEvent] {
+        let encoder = JSONEncoder()
+        var bytes = 0
+        var batch: [QueuedEvent] = []
+        for event in events {
+            bytes += (try? encoder.encode(event).count) ?? 0
+            guard batch.isEmpty || bytes <= batchBytes else { break }
+            batch.append(event)
+        }
+        return batch
     }
 
     /// Whether to go on after an attempt; a failure starts the next pause.
@@ -198,7 +217,8 @@ final class EventQueue: @unchecked Sendable {
     }
 
     /// Writes the queue to disk, or removes the file when nothing is pending
-    /// – also after an opt-out.
+    /// – also after an opt-out. MetricKit's reports stay in memory only: no
+    /// crash report or other diagnostic is ever written to the device.
     func persist() {
         guard let storeURL else { return }
         if isOptedOut() {
@@ -207,7 +227,7 @@ final class EventQueue: @unchecked Sendable {
                 identifies.removeAll()
             }
         }
-        let stored = lock.withLock { Stored(events: events, identifies: identifies) }
+        let stored = lock.withLock { Stored(events: events.filter { !$0.isDiagnostic }, identifies: identifies) }
         do {
             if stored.isEmpty {
                 if FileManager.default.fileExists(atPath: storeURL.path) {

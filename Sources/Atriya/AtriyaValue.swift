@@ -31,12 +31,6 @@ public enum AtriyaValue: Sendable, Codable, Equatable {
         case .bool(let value): try container.encode(value)
         }
     }
-
-    /// NaN and infinity have no JSON form; such values are left out.
-    var isJSONNumberSafe: Bool {
-        if case .double(let value) = self { return value.isFinite }
-        return true
-    }
 }
 
 extension AtriyaValue: ExpressibleByStringLiteral {

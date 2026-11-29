@@ -137,6 +137,38 @@ private func event(_ name: String, at date: Date = Date()) -> QueuedEvent {
         #expect(queue.count == 0)
     }
 
+    /// The backend refuses requests over 512 KB, and with them every event inside: thirty
+    /// crash reports of 30 KB each go out in three requests instead of one.
+    @Test func batchesStayBelowFourHundredKilobytes() async throws {
+        let transport = MockTransport()
+        let queue = EventQueue(apiKey: "k", context: .test, transport: transport, storeURL: nil)
+        let frames = String(repeating: "SwiftUICore +0x3b6d8c\n", count: 1_350)
+        for index in 0..<30 {
+            queue.enqueue(QueuedEvent(
+                type: "error", name: "Crash \(index)", properties: ["frames": .string(frames)],
+                occurredAt: Date(), isDiagnostic: true
+            ))
+        }
+        for index in 0..<5 { queue.enqueue(event("e\(index)")) }
+        await queue.flush()
+        #expect(transport.batchSizes == [13, 13, 9])
+        for batch in transport.batches {
+            #expect(try JSONEncoder().encode(batch).count < EventQueue.batchBytes + 2_000)
+        }
+        #expect(queue.count == 0)
+    }
+
+    @Test func anEventLargerThanABatchStillGoesAlone() async {
+        let transport = MockTransport()
+        let queue = EventQueue(apiKey: "k", context: .test, transport: transport, storeURL: nil)
+        var huge = event("huge")
+        huge.properties = ["blob": .string(String(repeating: "x", count: 500_000))]
+        queue.enqueue(huge)
+        queue.enqueue(event("small"))
+        await queue.flush()
+        #expect(transport.batchSizes == [1, 1])
+    }
+
     @Test func keepsEventsWhileTheBackendIsUnreachable() async {
         let transport = MockTransport(results: [.retryLater])
         let clock = TestClock()
@@ -428,10 +460,16 @@ private func event(_ name: String, at date: Date = Date()) -> QueuedEvent {
         #expect(report.properties["kind"] == "crash")
         #expect(report.properties["appVersion"] == "1.4")
         #expect(report.properties["frames"] == "SimpleTime +0x1a2b3c\nSwiftUI +0x181cd\nUIKitCore +0x1000")
+        #expect(report.properties["crashedThread"] == 1)
+        #expect(report.properties["threads"] == .array([
+            .object(["number": 0, "main": true, "frames": "libsystem_kernel.dylib +0x1e240"]),
+        ]))
+        #expect(report.properties["virtualMemoryRegionInfo"] == "0 is not in any region.")
         #expect(report.properties["binaryImages"] == """
             9E8D8DE8-794B-3F11-9C1C-4D3C1B2F8E10 SimpleTime
             B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03 SwiftUI
             0C7A1E55-4B8F-3E62-A9D1-7F3B2C4E6A18 UIKitCore
+            70B89F27-1634-3580-A695-57CDB41D7743 libsystem_kernel.dylib
             """)
     }
 

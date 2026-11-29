@@ -1,0 +1,244 @@
+{
+  "version" : "1.0.0",
+  "callStackTree" : {
+    "callStackPerThread" : true,
+    "callStacks" : [
+      {
+        "threadAttributed" : true,
+        "callStackRootFrames" : [
+          {
+            "binaryUUID" : "8F9E0D1C-2B3A-3948-8576-6574839201AB",
+            "offsetIntoBinaryTextSegment" : 7331119104,
+            "sampleCount" : 120,
+            "subFrames" : [
+              {
+                "binaryUUID" : "9E8D8DE8-794B-3F11-9C1C-4D3C1B2F8E10",
+                "offsetIntoBinaryTextSegment" : 4340137984,
+                "sampleCount" : 120,
+                "subFrames" : [
+                  {
+                    "binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03",
+                    "offsetIntoBinaryTextSegment" : 7560232960,
+                    "sampleCount" : 120,
+                    "subFrames" : [
+                      {
+                        "binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03",
+                        "offsetIntoBinaryTextSegment" : 7560232960,
+                        "sampleCount" : 120,
+                        "subFrames" : [
+                          {
+                            "binaryUUID" : "0C7A1E55-4B8F-3E62-A9D1-7F3B2C4E6A18",
+                            "offsetIntoBinaryTextSegment" : 6687555584,
+                            "sampleCount" : 120,
+                            "subFrames" : [
+                              {
+                                "binaryUUID" : "0C7A1E55-4B8F-3E62-A9D1-7F3B2C4E6A18",
+                                "offsetIntoBinaryTextSegment" : 6687555584,
+                                "sampleCount" : 120,
+                                "subFrames" : [
+                                  {
+                                    "binaryUUID" : "1B2C3D4E-5F60-3718-89AB-CDEF01234567",
+                                    "offsetIntoBinaryTextSegment" : 7972978688,
+                                    "sampleCount" : 120,
+                                    "subFrames" : [
+                                      {
+                                        "binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D",
+                                        "offsetIntoBinaryTextSegment" : 6648233984,
+                                        "sampleCount" : 120,
+                                        "subFrames" : [
+                                          {
+                                            "binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D",
+                                            "offsetIntoBinaryTextSegment" : 6648233984,
+                                            "sampleCount" : 120,
+                                            "subFrames" : [
+                                              {
+                                                "binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D",
+                                                "offsetIntoBinaryTextSegment" : 6648233984,
+                                                "sampleCount" : 14,
+                                                "subFrames" : [
+                                                  {
+                                                    "binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D",
+                                                    "offsetIntoBinaryTextSegment" : 6648233984,
+                                                    "sampleCount" : 14,
+                                                    "subFrames" : [
+                                                      {
+                                                        "binaryUUID" : "70B89F27-1634-3580-A695-57CDB41D7743",
+                                                        "offsetIntoBinaryTextSegment" : 8049393664,
+                                                        "sampleCount" : 14,
+                                                        "binaryName" : "libsystem_kernel.dylib",
+                                                        "address" : 8049396964
+                                                      }
+                                                    ],
+                                                    "binaryName" : "CoreFoundation",
+                                                    "address" : 6648475844
+                                                  }
+                                                ],
+                                                "binaryName" : "CoreFoundation",
+                                                "address" : 6648472032
+                                              },
+                                              {
+                                                "binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D",
+                                                "offsetIntoBinaryTextSegment" : 6648233984,
+                                                "sampleCount" : 106,
+                                                "subFrames" : [
+                                                  {
+                                                    "binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D",
+                                                    "offsetIntoBinaryTextSegment" : 6648233984,
+                                                    "sampleCount" : 106,
+                                                    "subFrames" : [
+                                                      {
+                                                        "binaryUUID" : "2D3E4F50-6172-3839-9AAB-BCCDDEEFF001",
+                                                        "offsetIntoBinaryTextSegment" : 6708920320,
+                                                        "sampleCount" : 106,
+                                                        "subFrames" : [
+                                                          {
+                                                            "binaryUUID" : "2D3E4F50-6172-3839-9AAB-BCCDDEEFF001",
+                                                            "offsetIntoBinaryTextSegment" : 6708920320,
+                                                            "sampleCount" : 106,
+                                                            "subFrames" : [
+                                                              {
+                                                                "binaryUUID" : "0C7A1E55-4B8F-3E62-A9D1-7F3B2C4E6A18",
+                                                                "offsetIntoBinaryTextSegment" : 6687555584,
+                                                                "sampleCount" : 106,
+                                                                "subFrames" : [
+                                                                  {
+                                                                    "binaryUUID" : "3F1C7A0E-2B4D-3C5E-9A8B-7D6E5F4A3B2C",
+                                                                    "offsetIntoBinaryTextSegment" : 7615021056,
+                                                                    "sampleCount" : 8,
+                                                                    "subFrames" : [
+                                                                      {
+                                                                        "binaryUUID" : "5E6F7081-92A3-3B4C-8D5E-6F708192A3B4",
+                                                                        "offsetIntoBinaryTextSegment" : 7813464064,
+                                                                        "sampleCount" : 8,
+                                                                        "binaryName" : "AttributeGraph",
+                                                                        "address" : 7813487680
+                                                                      }
+                                                                    ],
+                                                                    "binaryName" : "SwiftUICore",
+                                                                    "address" : 7618918928
+                                                                  },
+                                                                  {
+                                                                    "binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03",
+                                                                    "offsetIntoBinaryTextSegment" : 7560232960,
+                                                                    "sampleCount" : 98,
+                                                                    "subFrames" : [
+                                                                      {
+                                                                        "binaryUUID" : "9E8D8DE8-794B-3F11-9C1C-4D3C1B2F8E10",
+                                                                        "offsetIntoBinaryTextSegment" : 4340137984,
+                                                                        "sampleCount" : 98,
+                                                                        "subFrames" : [
+                                                                          {
+                                                                            "binaryUUID" : "4C2B9A71-0D3E-3B5F-8A6C-1E9F7D2B4A60",
+                                                                            "offsetIntoBinaryTextSegment" : 4351361024,
+                                                                            "sampleCount" : 98,
+                                                                            "subFrames" : [
+                                                                              {
+                                                                                "binaryUUID" : "7A1D2E3F-4B5C-3D6E-8F70-81A2B3C4D5E6",
+                                                                                "offsetIntoBinaryTextSegment" : 6881542144,
+                                                                                "sampleCount" : 38,
+                                                                                "binaryName" : "libswiftCore.dylib",
+                                                                                "address" : 6881658024
+                                                                              },
+                                                                              {
+                                                                                "binaryUUID" : "7A1D2E3F-4B5C-3D6E-8F70-81A2B3C4D5E6",
+                                                                                "offsetIntoBinaryTextSegment" : 6881542144,
+                                                                                "sampleCount" : 60,
+                                                                                "subFrames" : [
+                                                                                  {
+                                                                                    "binaryUUID" : "6B7C8D9E-0F10-3233-8445-566778899AAB",
+                                                                                    "offsetIntoBinaryTextSegment" : 9034137600,
+                                                                                    "sampleCount" : 60,
+                                                                                    "binaryName" : "libsystem_platform.dylib",
+                                                                                    "address" : 9034144320
+                                                                                  }
+                                                                                ],
+                                                                                "binaryName" : "libswiftCore.dylib",
+                                                                                "address" : 6881779956
+                                                                              }
+                                                                            ],
+                                                                            "binaryName" : "SimpleTimeKit",
+                                                                            "address" : 4351503128
+                                                                          }
+                                                                        ],
+                                                                        "binaryName" : "SimpleTime",
+                                                                        "address" : 4340589248
+                                                                      }
+                                                                    ],
+                                                                    "binaryName" : "SwiftUI",
+                                                                    "address" : 7560881856
+                                                                  }
+                                                                ],
+                                                                "binaryName" : "UIKitCore",
+                                                                "address" : 6689340556
+                                                              }
+                                                            ],
+                                                            "binaryName" : "QuartzCore",
+                                                            "address" : 6709111896
+                                                          }
+                                                        ],
+                                                        "binaryName" : "QuartzCore",
+                                                        "address" : 6709110080
+                                                      }
+                                                    ],
+                                                    "binaryName" : "CoreFoundation",
+                                                    "address" : 6648867008
+                                                  }
+                                                ],
+                                                "binaryName" : "CoreFoundation",
+                                                "address" : 6648864076
+                                              }
+                                            ],
+                                            "binaryName" : "CoreFoundation",
+                                            "address" : 6648470472
+                                          }
+                                        ],
+                                        "binaryName" : "CoreFoundation",
+                                        "address" : 6648467268
+                                      }
+                                    ],
+                                    "binaryName" : "GraphicsServices",
+                                    "address" : 7972983892
+                                  }
+                                ],
+                                "binaryName" : "UIKitCore",
+                                "address" : 6691639924
+                              }
+                            ],
+                            "binaryName" : "UIKitCore",
+                            "address" : 6691638940
+                          }
+                        ],
+                        "binaryName" : "SwiftUI",
+                        "address" : 7577256132
+                      }
+                    ],
+                    "binaryName" : "SwiftUI",
+                    "address" : 7577255704
+                  }
+                ],
+                "binaryName" : "SimpleTime",
+                "address" : 4340161324
+              }
+            ],
+            "binaryName" : "dyld",
+            "address" : 7331204020
+          }
+        ]
+      }
+    ]
+  },
+  "diagnosticMetaData" : {
+    "appBuildVersion" : "12",
+    "appVersion" : "1.4",
+    "regionFormat" : "DE",
+    "osVersion" : "iPhone OS 27.1 (24B83)",
+    "deviceType" : "iPhone18,2",
+    "platformArchitecture" : "arm64e",
+    "isTestFlightApp" : false,
+    "lowPowerModeEnabled" : false,
+    "pid" : 2214,
+    "bundleIdentifier" : "com.lacodea.simpletime",
+    "hangDuration" : "4 sec"
+  },
+  "hangType" : "Main Runloop Hang"
+}

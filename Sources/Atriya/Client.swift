@@ -253,13 +253,17 @@ final class AtriyaClient: @unchecked Sendable {
 
     // MARK: - Recording
 
+    /// Events carry the current screen unless they name one – except
+    /// MetricKit's reports (`diagnostic`): they arrive on a later launch, when
+    /// the screen has nothing to do with them.
     func record(
         type: String,
         name: String? = nil,
         value: Double? = nil,
         path: String? = nil,
-        properties: [String: AtriyaValue]? = nil,
-        at date: Date = Date()
+        properties: [String: PropertyValue]? = nil,
+        at date: Date = Date(),
+        diagnostic: Bool = false
     ) {
         guard !isOptedOut else {
             forgetIdentifiersAfterOptOut()
@@ -273,11 +277,12 @@ final class AtriyaClient: @unchecked Sendable {
             type: type,
             name: name,
             value: value,
-            path: path ?? screen,
+            path: path ?? (diagnostic ? nil : screen),
             properties: properties,
             userId: userId,
             visitorId: visitorId,
-            occurredAt: date
+            occurredAt: date,
+            isDiagnostic: diagnostic
         )
         // Once enough is waiting, send at once – unless the last attempt
         // failed: then the pause decides, not every new event.
@@ -310,7 +315,9 @@ final class AtriyaClient: @unchecked Sendable {
             log.error("Atriya.identify needs a user ID; the call was ignored.")
             return
         }
-        let identify = PendingIdentify(userId: userId, email: email, name: name, properties: properties).limited()
+        let identify = PendingIdentify(
+            userId: userId, email: email, name: name, properties: properties?.propertyValues
+        ).limited()
         if identify.userId.utf16.count < userId.utf16.count {
             log.error("Atriya.identify: user IDs are cut to \(Limits.userId) characters.")
         }
@@ -341,7 +348,9 @@ final class AtriyaClient: @unchecked Sendable {
             crashReporter = CrashReporter.register { [weak self] reports in
                 guard let self else { return }
                 for report in reports {
-                    self.record(type: "error", name: report.name, properties: report.properties, at: report.date)
+                    self.record(
+                        type: report.type, name: report.name, properties: report.properties, at: report.date, diagnostic: true
+                    )
                 }
                 Task { await self.queue.flush() }
             }

@@ -1,0 +1,79 @@
+{
+  "version" : "1.0.0",
+  "callStackTree" : {
+    "callStackPerThread" : true,
+    "callStacks" : [
+      {
+        "threadAttributed" : true,
+        "callStackRootFrames" : [
+          {"binaryUUID" : "70B89F27-1634-3580-A695-57CDB41D7743", "offsetIntoBinaryTextSegment" : 8049393664, "sampleCount" : 1, "binaryName" : "libsystem_kernel.dylib", "address" : 8049405744, "subFrames" : [
+{"binaryUUID" : "0A1B2C3D-4E5F-3061-8273-8495A6B7C8D9", "offsetIntoBinaryTextSegment" : 9034399744, "sampleCount" : 1, "binaryName" : "libsystem_pthread.dylib", "address" : 9034422828, "subFrames" : [
+{"binaryUUID" : "1A2B3C4D-5E6F-3708-8192-A3B4C5D6E7F8", "offsetIntoBinaryTextSegment" : 7040401408, "sampleCount" : 1, "binaryName" : "libsqlite3.dylib", "address" : 7040983460, "subFrames" : [
+{"binaryUUID" : "1A2B3C4D-5E6F-3708-8192-A3B4C5D6E7F8", "offsetIntoBinaryTextSegment" : 7040401408, "sampleCount" : 1, "binaryName" : "libsqlite3.dylib", "address" : 7040649168, "subFrames" : [
+{"binaryUUID" : "1A2B3C4D-5E6F-3708-8192-A3B4C5D6E7F8", "offsetIntoBinaryTextSegment" : 7040401408, "sampleCount" : 1, "binaryName" : "libsqlite3.dylib", "address" : 7040564040, "subFrames" : [
+{"binaryUUID" : "4C2B9A71-0D3E-3B5F-8A6C-1E9F7D2B4A60", "offsetIntoBinaryTextSegment" : 4351361024, "sampleCount" : 1, "binaryName" : "SimpleTimeKit", "address" : 4351603408, "subFrames" : [
+{"binaryUUID" : "4C2B9A71-0D3E-3B5F-8A6C-1E9F7D2B4A60", "offsetIntoBinaryTextSegment" : 4351361024, "sampleCount" : 1, "binaryName" : "SimpleTimeKit", "address" : 4351599092, "subFrames" : [
+{"binaryUUID" : "9E8D8DE8-794B-3F11-9C1C-4D3C1B2F8E10", "offsetIntoBinaryTextSegment" : 4340137984, "sampleCount" : 1, "binaryName" : "SimpleTime", "address" : 4340646632, "subFrames" : [
+{"binaryUUID" : "9E8D8DE8-794B-3F11-9C1C-4D3C1B2F8E10", "offsetIntoBinaryTextSegment" : 4340137984, "sampleCount" : 1, "binaryName" : "SimpleTime", "address" : 4340644256, "subFrames" : [
+{"binaryUUID" : "0C7A1E55-4B8F-3E62-A9D1-7F3B2C4E6A18", "offsetIntoBinaryTextSegment" : 6687555584, "sampleCount" : 1, "binaryName" : "UIKitCore", "address" : 6694706756, "subFrames" : [
+{"binaryUUID" : "0C7A1E55-4B8F-3E62-A9D1-7F3B2C4E6A18", "offsetIntoBinaryTextSegment" : 6687555584, "sampleCount" : 1, "binaryName" : "UIKitCore", "address" : 6694705960, "subFrames" : [
+{"binaryUUID" : "0C7A1E55-4B8F-3E62-A9D1-7F3B2C4E6A18", "offsetIntoBinaryTextSegment" : 6687555584, "sampleCount" : 1, "binaryName" : "UIKitCore", "address" : 6690328332, "subFrames" : [
+{"binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D", "offsetIntoBinaryTextSegment" : 6648233984, "sampleCount" : 1, "binaryName" : "CoreFoundation", "address" : 6648684964, "subFrames" : [
+{"binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D", "offsetIntoBinaryTextSegment" : 6648233984, "sampleCount" : 1, "binaryName" : "CoreFoundation", "address" : 6648867008, "subFrames" : [
+{"binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D", "offsetIntoBinaryTextSegment" : 6648233984, "sampleCount" : 1, "binaryName" : "CoreFoundation", "address" : 6648864076, "subFrames" : [
+{"binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D", "offsetIntoBinaryTextSegment" : 6648233984, "sampleCount" : 1, "binaryName" : "CoreFoundation", "address" : 6648470472, "subFrames" : [
+{"binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D", "offsetIntoBinaryTextSegment" : 6648233984, "sampleCount" : 1, "binaryName" : "CoreFoundation", "address" : 6648467268, "subFrames" : [
+{"binaryUUID" : "1B2C3D4E-5F60-3718-89AB-CDEF01234567", "offsetIntoBinaryTextSegment" : 7972978688, "sampleCount" : 1, "binaryName" : "GraphicsServices", "address" : 7972983892, "subFrames" : [
+{"binaryUUID" : "0C7A1E55-4B8F-3E62-A9D1-7F3B2C4E6A18", "offsetIntoBinaryTextSegment" : 6687555584, "sampleCount" : 1, "binaryName" : "UIKitCore", "address" : 6691639924, "subFrames" : [
+{"binaryUUID" : "0C7A1E55-4B8F-3E62-A9D1-7F3B2C4E6A18", "offsetIntoBinaryTextSegment" : 6687555584, "sampleCount" : 1, "binaryName" : "UIKitCore", "address" : 6691638940, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7577256132, "subFrames" : [
+{"binaryUUID" : "B5F3A6C2-6C1D-3D8E-9F4B-2A7E5C1D9B03", "offsetIntoBinaryTextSegment" : 7560232960, "sampleCount" : 1, "binaryName" : "SwiftUI", "address" : 7577255704, "subFrames" : [
+{"binaryUUID" : "9E8D8DE8-794B-3F11-9C1C-4D3C1B2F8E10", "offsetIntoBinaryTextSegment" : 4340137984, "sampleCount" : 1, "binaryName" : "SimpleTime", "address" : 4340161324, "subFrames" : [
+{"binaryUUID" : "8F9E0D1C-2B3A-3948-8576-6574839201AB", "offsetIntoBinaryTextSegment" : 7331119104, "sampleCount" : 1, "binaryName" : "dyld", "address" : 7331204020}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}]}
+        ]
+      },
+      {
+        "threadAttributed" : false,
+        "callStackRootFrames" : [
+          {"binaryUUID" : "70B89F27-1634-3580-A695-57CDB41D7743", "offsetIntoBinaryTextSegment" : 8049393664, "sampleCount" : 1, "binaryName" : "libsystem_kernel.dylib", "address" : 8049396964, "subFrames" : [
+{"binaryUUID" : "70B89F27-1634-3580-A695-57CDB41D7743", "offsetIntoBinaryTextSegment" : 8049393664, "sampleCount" : 1, "binaryName" : "libsystem_kernel.dylib", "address" : 8049410680, "subFrames" : [
+{"binaryUUID" : "70B89F27-1634-3580-A695-57CDB41D7743", "offsetIntoBinaryTextSegment" : 8049393664, "sampleCount" : 1, "binaryName" : "libsystem_kernel.dylib", "address" : 8049410352, "subFrames" : [
+{"binaryUUID" : "70B89F27-1634-3580-A695-57CDB41D7743", "offsetIntoBinaryTextSegment" : 8049393664, "sampleCount" : 1, "binaryName" : "libsystem_kernel.dylib", "address" : 8049409912, "subFrames" : [
+{"binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D", "offsetIntoBinaryTextSegment" : 6648233984, "sampleCount" : 1, "binaryName" : "CoreFoundation", "address" : 6648472652, "subFrames" : [
+{"binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D", "offsetIntoBinaryTextSegment" : 6648233984, "sampleCount" : 1, "binaryName" : "CoreFoundation", "address" : 6648470472, "subFrames" : [
+{"binaryUUID" : "6A7B8C9D-0E1F-3A2B-8C3D-4E5F6A7B8C9D", "offsetIntoBinaryTextSegment" : 6648233984, "sampleCount" : 1, "binaryName" : "CoreFoundation", "address" : 6648467268, "subFrames" : [
+{"binaryUUID" : "4D5E6F70-8192-3A3B-8C4D-5E6F70819203", "offsetIntoBinaryTextSegment" : 6663307264, "sampleCount" : 1, "binaryName" : "Foundation", "address" : 6663654428, "subFrames" : [
+{"binaryUUID" : "4D5E6F70-8192-3A3B-8C4D-5E6F70819203", "offsetIntoBinaryTextSegment" : 6663307264, "sampleCount" : 1, "binaryName" : "Foundation", "address" : 6663653944, "subFrames" : [
+{"binaryUUID" : "0C7A1E55-4B8F-3E62-A9D1-7F3B2C4E6A18", "offsetIntoBinaryTextSegment" : 6687555584, "sampleCount" : 1, "binaryName" : "UIKitCore", "address" : 6696872980, "subFrames" : [
+{"binaryUUID" : "4D5E6F70-8192-3A3B-8C4D-5E6F70819203", "offsetIntoBinaryTextSegment" : 6663307264, "sampleCount" : 1, "binaryName" : "Foundation", "address" : 6663741944, "subFrames" : [
+{"binaryUUID" : "0A1B2C3D-4E5F-3061-8273-8495A6B7C8D9", "offsetIntoBinaryTextSegment" : 9034399744, "sampleCount" : 1, "binaryName" : "libsystem_pthread.dylib", "address" : 9034414536, "subFrames" : [
+{"binaryUUID" : "0A1B2C3D-4E5F-3061-8273-8495A6B7C8D9", "offsetIntoBinaryTextSegment" : 9034399744, "sampleCount" : 1, "binaryName" : "libsystem_pthread.dylib", "address" : 9034406440}]}]}]}]}]}]}]}]}]}]}]}]}
+        ]
+      },
+      {
+        "threadAttributed" : false,
+        "callStackRootFrames" : [
+          {"binaryUUID" : "70B89F27-1634-3580-A695-57CDB41D7743", "offsetIntoBinaryTextSegment" : 8049393664, "sampleCount" : 1, "binaryName" : "libsystem_kernel.dylib", "address" : 8049399224, "subFrames" : [
+{"binaryUUID" : "0A1B2C3D-4E5F-3061-8273-8495A6B7C8D9", "offsetIntoBinaryTextSegment" : 9034399744, "sampleCount" : 1, "binaryName" : "libsystem_pthread.dylib", "address" : 9034406196, "subFrames" : [
+{"binaryUUID" : "0A1B2C3D-4E5F-3061-8273-8495A6B7C8D9", "offsetIntoBinaryTextSegment" : 9034399744, "sampleCount" : 1, "binaryName" : "libsystem_pthread.dylib", "address" : 9034406428}]}]}
+        ]
+      }
+    ]
+  },
+  "diagnosticMetaData" : {
+    "appBuildVersion" : "12",
+    "appVersion" : "1.4",
+    "regionFormat" : "DE",
+    "osVersion" : "iPhone OS 27.1 (24B83)",
+    "deviceType" : "iPhone18,2",
+    "platformArchitecture" : "arm64e",
+    "isTestFlightApp" : false,
+    "lowPowerModeEnabled" : false,
+    "pid" : 2214,
+    "bundleIdentifier" : "com.lacodea.simpletime",
+    "exceptionType" : 10,
+    "signal" : 9,
+    "exceptionCode" : 0,
+    "terminationReason" : "Namespace FRONTBOARD, Code 0x8badf00d <RBSTerminateContext| domain:10 code:0x8BADF00D explanation:scene-update watchdog transgression: app<com.lacodea.simpletime(6F0C1B2A-4D3E-4F50-8A61-7B8C9D0E1F23)>:2214 exhausted real (wall clock) time allowance of 10.00 seconds ProcessVisibility: Background ProcessState: Running WatchdogEvent: scene-update WatchdogVisibility: Background WatchdogCPUStatistics: ( \"Elapsed total CPU time (seconds): 11.210 (user 7.010, system 4.200), 56% CPU\", \"Elapsed application CPU time (seconds): 9.437, 47% CPU\" ) reportType:CrashLog maxTerminationResistance:Interactive>"
+  }
+}

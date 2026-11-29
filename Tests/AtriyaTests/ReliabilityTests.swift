@@ -143,7 +143,7 @@ private func storedKeys(_ defaults: UserDefaults) -> [String] {
     }
 
     @Test func manyPropertiesAreDroppedUntilTheRestFits() throws {
-        var many: [String: AtriyaValue] = [:]
+        var many: [String: PropertyValue] = [:]
         for index in 0..<2_000 { many["key\(index)"] = .int(index) }
         let properties = try #require(Limits.properties(many))
         #expect(!properties.isEmpty)

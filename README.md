@@ -1,14 +1,16 @@
 # Atriya for iOS and macOS
 
 App analytics and crash reports for SwiftUI and UIKit/AppKit apps, sent to your
-Atriya backend. iOS 16+, macOS 13+, watchOS 9+ and visionOS 1+ (crash and hang
-reports need MetricKit, which watchOS doesn't have).
+Atriya backend. iOS 16+, macOS 13+, watchOS 9+ and visionOS 1+ (crash reports
+and the other diagnostics need MetricKit, which watchOS doesn't have).
 
 - **Usage:** active users, sessions and time in the app, screens, retention
 - **Your events:** e.g. `timer_started`, optionally with a value (counts as revenue)
 - **Versions and devices:** app version, OS version, device model
-- **Crashes and hangs:** via Apple's MetricKit, with the stack of the affected thread –
+- **Crashes and hangs:** via Apple's MetricKit, with the stacks of all threads –
   with functions, files and lines once you upload the dSYMs
+- **More diagnostics:** CPU and disk write exceptions and slow launches, also with
+  their stacks, and per day how often the app ended and why (app exits)
 - **Privacy:** an anonymous install ID instead of the advertising ID, so no
   tracking prompt; `Atriya.optOut()` stops recording and forgets the IDs; an
   [anonymous mode](#anonymous-mode) keeps nothing on the device at all
@@ -19,16 +21,22 @@ dashboard work for apps the same way as for websites.
 ## Setup
 
 1. In the Atriya dashboard, open your project → Settings → Platforms and add an
-   **iOS app** or **Mac app**. Copy its key.
+   **iOS app**, **Mac app** or **Watch app**. Copy its key. An Apple Watch app gets
+   a key of its own, so its users and screens stay apart from the iPhone app's.
 2. Add the package to your app: in Xcode choose File → Add Package
    Dependencies…, enter `https://github.com/atriya-hq/atriya-swift` and add the
    `Atriya` library to your app target. In a `Package.swift`:
 
    ```swift
-   .package(url: "https://github.com/atriya-hq/atriya-swift", from: "0.1.5")
+   .package(url: "https://github.com/atriya-hq/atriya-swift", from: "0.2.0")
    // in your target's dependencies:
    .product(name: "Atriya", package: "atriya-swift")
    ```
+
+   0.2.0 needs an Atriya server from the release that goes with it: one that
+   takes diagnostics of up to 32 KB and the `app_exits` event. An older server
+   takes 8 KB per event, refuses the larger crash reports and doesn't know app
+   exits.
 
 3. Start the SDK early:
 
@@ -115,18 +123,24 @@ websites. It keeps the country but not region and city, and neither the
 User-Agent nor a user ID.
 
 What you get: active devices, opens and time in the app per day, screens,
-events, versions, devices, countries, crashes and hangs. What you don't:
-installs (take them from App Store Connect), retention and unique users over
-more than a day. Crash-free figures count device-days.
+events, versions, devices, countries, crashes, hangs, the other diagnostics and
+app exits. What you don't: installs (take them from App Store Connect),
+retention and unique users over more than a day. Crash-free figures count
+device-days.
+
+For 7 and 30 days the dashboard then shows the users of an average day, and
+the versions as devices per day – a sum over the days would count a daily user
+once per day.
 
 The opt-out still applies and is the one thing the SDK stores – only once the
 user turns recording off.
 
 ## Crash symbolication
 
-Crash and hang stacks arrive as offsets into your binaries. Upload the debug
-symbols (dSYMs) of each release build, and the dashboard shows the functions,
-files and lines – including inlined calls – instead.
+The stacks of crashes, hangs and the other diagnostics arrive as offsets into
+your binaries. Upload the debug symbols (dSYMs) of each release build, and the
+dashboard shows the functions, files and lines – including inlined calls –
+instead.
 
 1. In the Atriya dashboard, open your project → Settings → **Debug symbols**
    and create an upload key (`atr_sk_…`). Keep it secret: unlike the app's
@@ -161,14 +175,16 @@ dwarf-with-dsym` – Xcode's default.
 
 ## How it works
 
-Events are queued and sent in batches every 15 seconds, when 30 are waiting
-and when the app goes to the background; apps that keep running in the
-background (location, workouts, audio) send at most once a minute there. Each
-event carries `offsetMs`, the time between the event and the upload, so the
-server places it correctly even if the device clock is wrong, and an `id` that
-stays the same on every attempt. Undelivered events and `identify` calls are
-written to `Caches/<bundle ID>/io.atriya/` (one file per key) and sent on the
-next launch; once delivered, they are removed from that file too.
+Events are queued and sent in batches – up to 100 events and 400 KB – every 15
+seconds, when 30 are waiting and when the app goes to the background; apps
+that keep running in the background (location, workouts, audio) send at most
+once a minute there. Each event carries `offsetMs`, the time between the event
+and the upload, so the server places it correctly even if the device clock is
+wrong, and an `id` that stays the same on every attempt. Undelivered events and
+`identify` calls are written to `Caches/<bundle ID>/io.atriya/` (one file per
+key) and sent on the next launch; once delivered, they are removed from that
+file too. MetricKit's reports are the exception: they stay in memory until
+sent and are never written to the device.
 
 When the backend can't be reached or answers with an error, the SDK pauses:
 15 seconds after the first failure, doubling up to 10 minutes, each time with
@@ -177,9 +193,87 @@ random jitter, so a server coming back isn't hit by every device at once. A
 its daily allowance and the server asks to wait until UTC midnight; the events
 stay queued meanwhile. `Atriya.flush()` respects the pause as well.
 
-MetricKit delivers crash reports on the next launch after a crash and hang
-reports at most once a day. Stack frames are sent as `Binary +offset`, with
-the UUID of each binary, so the backend can match them to the uploaded dSYMs.
+MetricKit delivers crash reports on the next launch after a crash, the other
+diagnostics and the app exits at most once a day. They are recorded at the
+time they happened, without the screen open when they arrive. Stack frames are
+sent as `Binary +offset`, with the UUID of each binary, so the backend can
+match them to the uploaded dSYMs. A report takes up to 32 KB, filled in this
+order until the next part doesn't fit: the crashed or hanging thread (up to 512
+frames), the main thread (256), the other threads running the app's own code
+in its executable or frameworks (64 each), the rest (their top 5 frames). What
+is left out is counted, not cut silently. Sampled stacks (hangs, CPU and disk
+writes, launches) follow the path most samples took.
+
+`Options.reportCrashes = false` turns all of it off, app exits included.
+
+## What 0.2.0 sends in addition
+
+0.1.5 sent 25 frames of the crashed or hanging thread. 0.2.0 sends more of each
+report and more kinds of report, all from Apple's MetricKit.
+
+**Every diagnostic** – an `error` event, as before for crashes and hangs:
+
+| Property | Content |
+|---|---|
+| `kind` | `crash`, `hang` (as before), `cpu`, `disk`, `launch` (new) |
+| `frames` | the thread the report is about (the crashed or hanging one): up to 512 frames (was 25), innermost first |
+| `framesOmitted` | how many frames of that thread were left out |
+| `crashedThread` | which of the threads that is (its number) |
+| `threads` | the other threads, each with `number`, `frames` (as above), `main` for the main thread and `omitted` |
+| `threadsOmitted` | how many threads were left out |
+| `binaryImages` | UUID and name of each binary in `frames` and `threads` (was: in `frames`) |
+| `appBinaries` | the names of the app's own binaries among them |
+| `isTestFlightApp` | whether the app came from TestFlight (iOS 17+) |
+
+A frame is the name of a binary (the app, one of its frameworks, a system
+library) and an offset into it: `SimpleTime +0x1a2b3c`.
+
+**Crashes** in addition:
+
+| Property | Content |
+|---|---|
+| `terminationReason` | the system's reason, up to 1000 characters (was 500) |
+| `exceptionName`, `exceptionClass`, `exceptionMessage` | an uncaught Objective-C exception (iOS 17+): its name (`NSRangeException`), class and message, up to 500 characters each |
+| `virtualMemoryRegionInfo` | for a bad access, where in memory it went, up to 500 characters |
+
+**CPU exceptions** (new; the system ends an app that uses too much CPU in the
+background), named `CPU: 90 sec`: `totalCPUTime` and `totalSampledTime`.
+**Disk write exceptions** (new), named `Disk writes: 1073.76 MB`:
+`writesCaused`. **Slow launches** (new, not on the Mac), named `Slow launch:
+4320 ms`: `launchDuration`. The values are as MetricKit writes them.
+
+**App exits** – a new event `app_exits`, at most once a day, without a name:
+
+| Property | Content |
+|---|---|
+| `appVersion`, `appBuildVersion`, `osVersion`, `deviceType` | app and device, as with crashes |
+| `from`, `to` | the period it covers (ISO 8601) |
+| `foreground` | how often the app ended on screen: `normal`, `memoryLimit`, `badAccess`, `abnormal`, `illegalInstruction`, `watchdog` |
+| `background` | how often it ended off screen: `normal`, `memoryLimit`, `cpuLimit`, `memoryPressure`, `badAccess`, `abnormal`, `illegalInstruction`, `watchdog`, `suspendedWithLockedFile`, `backgroundTaskTimeout` |
+
+Counts of zero are left out; a period without exits sends nothing.
+
+All of it is technical data about the app:
+
+- **No personal data.** Stacks are names of binaries and offsets, and the
+  texts come from the system. UUIDs in them – they name the user's persona on
+  the device and the app's container – and user folders on the Mac are
+  replaced. One thing to keep in mind: `exceptionMessage` is whatever the code
+  that raised the exception wrote into it. MetricKit doesn't redact it, so
+  don't put personal data into exception reasons.
+- **In anonymous mode** these events carry neither an install ID nor a user
+  ID, like every event, and aren't linked to a user.
+- **Without anonymous mode** they carry the install ID and – once your app
+  called `identify` – the user ID, like all other events.
+- **Nothing is stored on the device:** reports and app exits wait in memory
+  until they are sent, in every mode. (0.1.5 wrote a crash report that wasn't
+  sent yet into its queue file, outside anonymous mode.) To tell the app's own
+  code from the system's, the SDK reads the names of the executable and the
+  frameworks in the app's bundle; it keeps nothing of that either.
+
+In App Store Connect this is crash data (crashes, app exits) and performance
+data (hangs, CPU, disk writes, launches) for app functionality; the privacy
+manifest already declares both.
 
 ## Privacy
 
@@ -191,7 +285,7 @@ privacy report for your app lists what Atriya collects:
 | Product interaction: screens, events, app opens | Analytics | no |
 | Device ID: the anonymous install ID | Analytics | no |
 | Coarse location: country, region and city, derived by the backend from the IP address | Analytics | no |
-| Crash data and performance data (hangs) | App functionality | no |
+| Crash data (crashes, app exits) and performance data (hangs, CPU and disk write exceptions, slow launches) | App functionality | no |
 | Other diagnostic data: app version, OS version, device model, handled errors | Analytics, app functionality | no |
 | User ID, email address and name – only what you pass to `identify` | Analytics | yes |
 

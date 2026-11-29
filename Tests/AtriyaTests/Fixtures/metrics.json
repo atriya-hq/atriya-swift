@@ -1,0 +1,56 @@
+{
+  "appVersion" : "1.4",
+  "timeStampBegin" : "2026-11-07 00:00:00",
+  "timeStampEnd" : "2026-11-07 23:59:00",
+  "metaData" : {
+    "appBuildVersion" : "12",
+    "osVersion" : "iPhone OS 27.1 (24B83)",
+    "regionFormat" : "DE",
+    "deviceType" : "iPhone18,2",
+    "platformArchitecture" : "arm64e",
+    "bundleIdentifier" : "com.lacodea.simpletime",
+    "pid" : 0,
+    "lowPowerModeEnabled" : false,
+    "isTestFlightApp" : false
+  },
+  "cpuMetrics" : {
+    "cumulativeCPUTime" : "2240 sec",
+    "cumulativeCPUInstructions" : "3.2 TB"
+  },
+  "memoryMetrics" : {
+    "peakMemoryUsage" : "212 MB",
+    "averageSuspendedMemory" : {
+      "averageValue" : "48 MB",
+      "standardDeviation" : 0,
+      "sampleCount" : 31
+    }
+  },
+  "applicationLaunchMetrics" : {
+    "histogrammedTimeToFirstDrawKey" : {
+      "histogramNumBuckets" : 1,
+      "histogramValue" : {
+        "0" : {
+          "bucketCount" : 9,
+          "bucketStart" : "300 ms",
+          "bucketEnd" : "310 ms"
+        }
+      }
+    }
+  },
+  "applicationExitMetrics" : {
+    "foregroundExitData" : {
+      "cumulativeNormalAppExitCount" : 3,
+      "cumulativeMemoryResourceLimitExitCount" : 0,
+      "cumulativeAppWatchdogExitCount" : 1,
+      "cumulativeCPUResourceLimitExitCount" : 0
+    },
+    "backgroundExitData" : {
+      "cumulativeMemoryPressureExitCount" : 12,
+      "cumulativeSuspendedWithLockedFileExitCount" : 1,
+      "cumulativeBackgroundTaskAssertionTimeoutExitCount" : 2,
+      "cumulativeBackgroundURLSessionCompletionTimeoutExitCount" : 0,
+      "cumulativeBackgroundFetchCompletionTimeoutExitCount" : 0,
+      "cumulativeCPUResourceLimitExitCount" : 0
+    }
+  }
+}
