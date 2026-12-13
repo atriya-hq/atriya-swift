@@ -115,6 +115,10 @@ nothing on the device:
 - events that couldn't be sent stay in memory instead of the caches directory
 - an install ID, user ID or waiting events from an earlier launch without
   anonymous mode are deleted on start
+- crash reports leave out the message of an Objective-C exception
+  (`exceptionMessage`, since 0.2.1): it is free text from whatever raised the
+  exception, and Core Data, for one, writes the values of an object into it.
+  Its name and class still go along
 
 The batches say they are anonymous. The backend then tells devices apart for
 one UTC day only, with a hash of a daily random salt, the IP address, the
@@ -233,7 +237,7 @@ library) and an offset into it: `SimpleTime +0x1a2b3c`.
 | Property | Content |
 |---|---|
 | `terminationReason` | the system's reason, up to 1000 characters (was 500) |
-| `exceptionName`, `exceptionClass`, `exceptionMessage` | an uncaught Objective-C exception (iOS 17+): its name (`NSRangeException`), class and message, up to 500 characters each |
+| `exceptionName`, `exceptionClass`, `exceptionMessage` | an uncaught Objective-C exception (iOS 17+): its name (`NSRangeException`), class and message, up to 500 characters each – the message not in anonymous mode (since 0.2.1) |
 | `virtualMemoryRegionInfo` | for a bad access, where in memory it went, up to 500 characters |
 
 **CPU exceptions** (new; the system ends an app that uses too much CPU in the
@@ -259,8 +263,10 @@ All of it is technical data about the app:
   texts come from the system. UUIDs in them – they name the user's persona on
   the device and the app's container – and user folders on the Mac are
   replaced. One thing to keep in mind: `exceptionMessage` is whatever the code
-  that raised the exception wrote into it. MetricKit doesn't redact it, so
-  don't put personal data into exception reasons.
+  that raised the exception wrote into it – also Apple's frameworks: Core Data
+  describes an object with its values. MetricKit doesn't redact it, so don't
+  put personal data into exception reasons; in anonymous mode it isn't sent
+  (since 0.2.1).
 - **In anonymous mode** these events carry neither an install ID nor a user
   ID, like every event, and aren't linked to a user.
 - **Without anonymous mode** they carry the install ID and – once your app

@@ -273,6 +273,12 @@ final class AtriyaClient: @unchecked Sendable {
             if type == "pageview", let path { currentScreen = path }
             return currentScreen
         }
+        // Measuring without asking, the app can't vouch for free text it didn't write: an exception's message is
+        // whatever raised it put there – Core Data, for one, writes the values of an object into it. Name and class
+        // still go along.
+        let properties = diagnostic && options.anonymous
+            ? properties?.filter { $0.key != "exceptionMessage" }
+            : properties
         let event = QueuedEvent(
             type: type,
             name: name,

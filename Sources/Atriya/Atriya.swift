@@ -17,7 +17,7 @@ import os
 /// permission prompt is needed. With `Options.anonymous` nothing is kept on the
 /// device at all.
 public enum Atriya {
-    public static let sdkVersion = "0.2.0"
+    public static let sdkVersion = "0.2.1"
 
     public struct Options: Sendable {
         /// Records app opens and foreground time (`app_open`, `app_background`).
@@ -35,7 +35,8 @@ public enum Atriya {
         /// `app_install` or `app_update`, and events that couldn't be sent
         /// stay in memory instead of the caches directory. The backend tells
         /// devices apart for one day at a time instead, keeps the country but
-        /// not region and city, and `identify` is ignored.
+        /// not region and city, and `identify` is ignored. Crash reports leave
+        /// out the message of an Objective-C exception (since 0.2.1).
         ///
         /// Daily figures stay – active devices, opens, time in the app,
         /// screens, events, crashes and hangs. Installs, retention and unique

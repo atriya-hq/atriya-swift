@@ -105,6 +105,33 @@ private func temporaryQueueFile() -> URL {
         #expect(atriya.queue.pending.map(\.path) == ["/Timer", nil, nil, "/Timer", "/Timer"])
     }
 
+    /// Measuring without asking, an exception's message stays on the device – Core Data writes an object's values
+    /// into it. With consent it goes along, as do name and class in either mode.
+    @Test func anonymousModeLeavesTheExceptionMessageOut() {
+        let crash: [String: PropertyValue] = [
+            "kind": "crash",
+            "exceptionName": "NSInvalidArgumentException",
+            "exceptionClass": "NSException",
+            "exceptionMessage": #"(entity: Task; id: 0x8a1f…; data: { name = "Kunde A"; })"#,
+        ]
+        let anonymous = diagnosticsClient(anonymous: true)
+        anonymous.record(type: "error", name: "Crash: EXC_CRASH (SIGABRT)", properties: crash, diagnostic: true)
+        let sent: [String: PropertyValue] = anonymous.queue.pending.first?.properties ?? [:]
+        #expect(sent["exceptionMessage"] == nil)
+        #expect(sent["exceptionName"] == "NSInvalidArgumentException")
+        #expect(sent["exceptionClass"] == "NSException")
+        #expect(sent["kind"] == "crash")
+
+        let withConsent = diagnosticsClient(anonymous: false)
+        withConsent.record(type: "error", name: "Crash: EXC_CRASH (SIGABRT)", properties: crash, diagnostic: true)
+        let kept: [String: PropertyValue] = withConsent.queue.pending.first?.properties ?? [:]
+        #expect(kept["exceptionMessage"] == crash["exceptionMessage"])
+
+        // An event the app records itself keeps what the app put into it.
+        anonymous.record(type: "event", name: "own", properties: ["exceptionMessage": "mine"])
+        #expect(anonymous.queue.pending.last?.properties?["exceptionMessage"] == "mine")
+    }
+
     @Test func reportsAreNeverWrittenToTheDevice() {
         let url = temporaryQueueFile()
         let atriya = diagnosticsClient(storeURL: url)
